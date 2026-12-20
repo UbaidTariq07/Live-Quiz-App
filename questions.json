@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Which protocol does the web primarily run on?",
+    "options": ["FTP", "HTTP/HTTPS", "SMTP", "SSH"],
+    "correct": [1],
+    "time_limit": 15
+  },
+  {
+    "question": "What does 'CSS' stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Creative Style System",
+      "Cascading Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "correct": [2],
+    "time_limit": 15
+  },
+  {
+    "question": "Which of these ARE Python web frameworks? (select all that apply)",
+    "options": ["Flask", "Django", "Laravel", "FastAPI"],
+    "correct": [0, 1, 3],
+    "time_limit": 20
+  },
+  {
+    "question": "In networking, what does 'IP' stand for?",
+    "options": ["Internet Protocol", "Internal Process", "Interface Point", "Information Packet"],
+    "correct": [0],
+    "time_limit": 15
+  },
+  {
+    "question": "Which of these are valid HTML tags? (select all that apply)",
+    "options": ["<script>", "<jscript>", "<link>", "<javascript>"],
+    "correct": [0, 2],
+    "time_limit": 20
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+quiz_state.sqlite3
+quiz_state.sqlite3-shm
+quiz_state.sqlite3-wal
+.pytest_cache/
+coverage.xml
